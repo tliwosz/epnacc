@@ -1,4 +1,4 @@
-BSW 5.4 station information file for EPN processing             02-12-2026 09:04
+BSW 5.4 station information file for EPN processing             02-12-2026 13:04
 --------------------------------------------------------------------------------
 
 FORMAT VERSION: 1.03
@@ -253,7 +253,7 @@ LODZ 12226M001        001  2008 03 10 00 00 00                       LODZ*      
 LOV6 10434M002        001  2011 08 16 00 00 00                       LOV6*                 lov600swe_20261022.log
 LPAL 81701M001        001  2001 05 17 00 00 00                       LPAL*                 lpal00esp_20251202.log
 LROC 10023M001        001  2001 11 23 00 00 00                       LROC*                 lroc00fra_20251117.log
-M0SE 12772M001        001  2002 01 01 00 00 00                       M0SE*                 m0se00ita_20231205.log
+M0SE 12772M001        001  2002 01 01 00 00 00                       M0SE*                 m0se00ita_20261202.log
 MAD2 13407S012        001  1997 10 30 00 00 00                       MAD2*                 mad200esp_20130131.log
 MADR 13407S012        001  1989 12 15 00 00 00                       MADR*                 madr00esp_20250218.log
 MAH1 13629M002        001  2021 11 29 12 30 00                       MAH1*                 mah100irl_20260413.log
@@ -3999,8 +3999,8 @@ M0SE 12772M001        001  2017 04 03 00 00 00  2017 05 29 00 00 00  LEICA GR25 
 M0SE 12772M001        001  2017 05 29 00 00 00  2018 07 10 10 00 00  LEICA GR25                                  999999  LEIAR25.R4      LEIT                        999999    0.0000    0.0000    0.0000          M0SE00ITA  M0SE00ITA               
 M0SE 12772M001        001  2018 07 10 10 00 00  2018 07 24 12 00 00  LEICA GR25                                  999999  LEIAR25.R4      LEIT                        999999    0.0000    0.0000    0.0000          M0SE00ITA  M0SE00ITA               
 M0SE 12772M001        001  2018 07 24 12 00 00  2020 03 23 16 00 00  LEICA GR25                                  999999  LEIAR25.R4      LEIT                        999999    0.0000    0.0000    0.0000          M0SE00ITA  M0SE00ITA               
-M0SE 12772M001        001  2020 03 23 16 00 00  2023 10 30 12 00 00  LEICA GR25                                  999999  LEIAR25.R4      LEIT                        999999    0.0000    0.0000    0.0000          M0SE00ITA  M0SE00ITA               
-M0SE 12772M001        001  2023 10 30 12 00 00                       LEICA GR50                                  999999  LEIAR25.R4      LEIT                        999999    0.0000    0.0000    0.0000          M0SE00ITA  M0SE00ITA               
+M0SE 12772M001        001  2020 03 23 16 00 00  2026 12 02 12 00 00  LEICA GR25                                  999999  LEIAR25.R4      LEIT                        999999    0.0000    0.0000    0.0000          M0SE00ITA  M0SE00ITA               
+M0SE 12772M001        001  2026 12 02 12 00 00                       LEICA GR50                                  999999  LEIAR25.R4      LEIT                        999999    0.0000    0.0000    0.0000          M0SE00ITA  M0SE00ITA               
 MAD2 13407S012        001  1997 10 30 00 00 00  1998 06 16 08 50 00  ROGUE SNR-12 RM                             999999  AOAD/M_T        NONE                        999999    0.0000    0.0000    0.0254          MAD200ESP  MAD200ESP               
 MAD2 13407S012        001  1998 06 16 08 50 00  1999 08 24 09 24 00  ROGUE SNR-12 RM                             999999  AOAD/M_T        NONE                        999999    0.0000    0.0000    0.0254          MAD200ESP  MAD200ESP               
 MAD2 13407S012        001  1999 08 24 09 24 00  1999 11 19 14 00 00  ROGUE SNR-12 RM                             999999  AOAD/M_T        NONE                        999999    0.0000    0.0000    0.0254          MAD200ESP  MAD200ESP               
