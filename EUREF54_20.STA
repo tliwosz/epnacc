@@ -1,4 +1,4 @@
-BSW 5.4 station information file for EPN processing             07-12-2026 09:04
+BSW 5.4 station information file for EPN processing             07-12-2026 13:04
 --------------------------------------------------------------------------------
 
 FORMAT VERSION: 1.03
@@ -118,7 +118,7 @@ DUB2 11901M002        001  2011 11 03 00 00 00                       DUB2*      
 DUBR 11901M001        001  2000 09 22 00 00 00  2012 10 24 00 00 00  DUBR*                 dubr00hrv_20250622.log
 DUTH 12621M001        001  2008 09 11 00 00 00                       DUTH*                 duth00grc_20261014.log
 DVCN 11709M001        001  2021 03 23 11 50 00                       DVCN*                 dvcn00svk_20260818.log
-DYNG 12602M006        001  2011 05 12 09 03 00                       DYNG*                 dyng00grc_20260623.log
+DYNG 12602M006        001  2011 05 12 09 03 00                       DYNG*                 dyng00grc_20261207.log
 EBRE 13410M001        001  1994 05 23 00 00 00                       EBRE*                 ebre00esp_20240718.log
 ECH2 13704M001        001  2019 10 02 00 00 00                       ECH2*                 ech200lux_20250312.log
 EDIN 13217S001        001  2000 03 16 00 00 00  2020 09 08 09 40 00  EDIN*                 edin00gbr_20230406.log
@@ -304,7 +304,7 @@ NOA1 12620M001        001  2006 03 13 12 05 00                       NOA1*      
 NOR7 10410M003        001  2011 06 22 00 00 00                       NOR7*                 nor700swe_20261021.log
 NOT1 12717M004        001  2000 09 15 00 00 00                       NOT1*                 not100ita_20260316.log
 NOTO 12717M003        001  1995 02 02 00 00 00  2000 09 09 00 00 00  NOTO*                 noto00ita_20240718.log
-NOVP 14801M001        001  2011 04 13 12 17 00                       NOVP*                 novp00blr_20240808.log
+NOVP 14801M001        001  2011 04 13 12 17 00                       NOVP*                 novp00blr_20261207.log
 NPAZ 12110M001        001  2005 10 27 00 00 00                       NPAZ*                 npaz00srb_20230207.log
 NPLD 13234M003        001  2000 08 15 12 00 00  2007 12 15 00 00 00  NPLD*                 npld00gbr_20071214.log
 NSSP 12312M001        001  1997 10 10 00 00 00  2010 07 10 00 00 00  NSSP*                 nssp00arm_20210427.log
@@ -2059,7 +2059,8 @@ DYNG 12602M006        001  2021 11 10 10 10 00  2022 11 30 14 26 00  SEPT POLARX
 DYNG 12602M006        001  2022 11 30 14 26 00  2024 09 19 08 15 00  SEPT POLARX5                                999999  TRM59800.00     NONE                        999999    0.0000    0.0000    2.0180          DYNG00GRC  DYNG00GRC               
 DYNG 12602M006        001  2024 09 19 08 15 00  2025 08 26 08 18 00  SEPT POLARX5                                999999  TRM59800.00     NONE                        999999    0.0000    0.0000    2.0180          DYNG00GRC  DYNG00GRC               
 DYNG 12602M006        001  2025 08 26 08 18 00  2026 05 21 00 00 00  SEPT POLARX5                                999999  TRM59800.00     NONE                        999999    0.0000    0.0000    2.0180          DYNG00GRC  DYNG00GRC               
-DYNG 12602M006        001  2026 05 21 00 00 00                       SEPT POLARX5                                999999  TRM159900.00    NONE                        999999    0.0005   -0.0027    2.0177          DYNG00GRC  DYNG00GRC               
+DYNG 12602M006        001  2026 05 21 00 00 00  2026 12 07 10 30 00  SEPT POLARX5                                999999  TRM159900.00    NONE                        999999    0.0005   -0.0027    2.0177          DYNG00GRC  DYNG00GRC               
+DYNG 12602M006        001  2026 12 07 10 30 00                       SEPT POLARX5                                999999  TRM159900.00    NONE                        999999    0.0005   -0.0027    2.0177          DYNG00GRC  DYNG00GRC               
 EBRE 13410M001        001  1994 05 23 00 00 00  1995 02 28 10 57 00  TRIMBLE 4000SSE                             999999  TRM14532.00     NONE                        999999    0.0000    0.0000    0.0540          EBRE00ESP  EBRE00ESP               
 EBRE 13410M001        001  1995 02 28 10 57 00  1997 04 15 10 13 00  TRIMBLE 4000SSE                             999999  MPLL1/L2_SURV   NONE                        999999    0.0000    0.0000    0.0540          EBRE00ESP  EBRE00ESP               
 EBRE 13410M001        001  1997 04 15 10 13 00  2005 11 16 13 00 00  TRIMBLE 4000SSI                             999999  TRM29659.00     NONE                        999999    0.0000    0.0000    0.0000          EBRE00ESP  EBRE00ESP               
@@ -4684,7 +4685,8 @@ NOVP 14801M001        001  2021 08 04 08 53 00  2021 08 25 11 42 00  LEICA GR10 
 NOVP 14801M001        001  2021 08 25 11 42 00  2022 01 03 16 30 00  LEICA GR30                                  999999  LEIAR25.R4      LEIT                        999999    0.0000    0.0000    0.3010          NOVP00BLR  NOVP00BLR               
 NOVP 14801M001        001  2022 01 03 16 30 00  2022 03 01 00 49 00  LEICA GR30                                  999999  LEIAR25.R4      LEIT                        999999    0.0000    0.0000    0.3010          NOVP00BLR  NOVP00BLR               
 NOVP 14801M001        001  2022 03 01 00 49 00  2022 03 10 12 33 00  LEICA GR30                                  999999  LEIAR25.R4      LEIT                        999999    0.0000    0.0000    0.3010          NOVP00BLR  NOVP00BLR               
-NOVP 14801M001        001  2022 03 10 12 33 00                       LEICA GR30                                  999999  LEIAR25.R4      LEIT                        999999    0.0000    0.0000    0.3010          NOVP00BLR  NOVP00BLR               
+NOVP 14801M001        001  2022 03 10 12 33 00  2026 12 07 08 37 00  LEICA GR30                                  999999  LEIAR25.R4      LEIT                        999999    0.0000    0.0000    0.3010          NOVP00BLR  NOVP00BLR               
+NOVP 14801M001        001  2026 12 07 08 37 00                       LEICA GR30                                  999999  LEIAR25.R4      LEIT                        999999    0.0000    0.0000    0.3010          NOVP00BLR  NOVP00BLR               
 NPAZ 12110M001        001  2005 10 27 00 00 00  2011 07 07 00 00 00  TRIMBLE 5700                                999999  TRM41249.00     TZGD                        999999    0.0000    0.0000    0.0000          NPAZ00SRB  NPAZ00SRB               
 NPAZ 12110M001        001  2011 07 07 00 00 00  2017 09 18 10 00 00  LEICA GRX1200GGPRO                          999999  LEIAT504        LEIS                        999999    0.0000    0.0000    0.0000          NPAZ00SRB  NPAZ00SRB               
 NPAZ 12110M001        001  2017 09 18 10 00 00  2017 09 18 11 29 00  LEICA GRX1200GGPRO                          999999  TRM115000.00    TZGD                        999999    0.0000    0.0000    0.0000    90.0  NPAZ00SRB  NPAZ00SRB               
