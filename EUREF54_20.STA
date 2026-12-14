@@ -1,4 +1,4 @@
-BSW 5.4 station information file for EPN processing             14-12-2026 04:04
+BSW 5.4 station information file for EPN processing             14-12-2026 09:04
 --------------------------------------------------------------------------------
 
 FORMAT VERSION: 1.03
@@ -304,7 +304,7 @@ NOA1 12620M001        001  2006 03 13 12 05 00                       NOA1*      
 NOR7 10410M003        001  2011 06 22 00 00 00                       NOR7*                 nor700swe_20261021.log
 NOT1 12717M004        001  2000 09 15 00 00 00                       NOT1*                 not100ita_20260316.log
 NOTO 12717M003        001  1995 02 02 00 00 00  2000 09 09 00 00 00  NOTO*                 noto00ita_20240718.log
-NOVP 14801M001        001  2011 04 13 12 17 00                       NOVP*                 novp00blr_20261207.log
+NOVP 14801M001        001  2011 04 13 12 17 00                       NOVP*                 novp00blr_20261214.log
 NPAZ 12110M001        001  2005 10 27 00 00 00                       NPAZ*                 npaz00srb_20230207.log
 NPLD 13234M003        001  2000 08 15 12 00 00  2007 12 15 00 00 00  NPLD*                 npld00gbr_20071214.log
 NSSP 12312M001        001  1997 10 10 00 00 00  2010 07 10 00 00 00  NSSP*                 nssp00arm_20210427.log
@@ -4687,7 +4687,8 @@ NOVP 14801M001        001  2021 08 25 11 42 00  2022 01 03 16 30 00  LEICA GR30 
 NOVP 14801M001        001  2022 01 03 16 30 00  2022 03 01 00 49 00  LEICA GR30                                  999999  LEIAR25.R4      LEIT                        999999    0.0000    0.0000    0.3010          NOVP00BLR  NOVP00BLR               
 NOVP 14801M001        001  2022 03 01 00 49 00  2022 03 10 12 33 00  LEICA GR30                                  999999  LEIAR25.R4      LEIT                        999999    0.0000    0.0000    0.3010          NOVP00BLR  NOVP00BLR               
 NOVP 14801M001        001  2022 03 10 12 33 00  2026 12 07 08 37 00  LEICA GR30                                  999999  LEIAR25.R4      LEIT                        999999    0.0000    0.0000    0.3010          NOVP00BLR  NOVP00BLR               
-NOVP 14801M001        001  2026 12 07 08 37 00                       LEICA GR30                                  999999  LEIAR25.R4      LEIT                        999999    0.0000    0.0000    0.3010          NOVP00BLR  NOVP00BLR               
+NOVP 14801M001        001  2026 12 07 08 37 00  2026 12 14 08 10 00  LEICA GR30                                  999999  LEIAR25.R4      LEIT                        999999    0.0000    0.0000    0.3010          NOVP00BLR  NOVP00BLR               
+NOVP 14801M001        001  2026 12 14 08 10 00                       LEICA GR30                                  999999  LEIAR25.R4      LEIT                        999999    0.0000    0.0000    0.3010          NOVP00BLR  NOVP00BLR               
 NPAZ 12110M001        001  2005 10 27 00 00 00  2011 07 07 00 00 00  TRIMBLE 5700                                999999  TRM41249.00     TZGD                        999999    0.0000    0.0000    0.0000          NPAZ00SRB  NPAZ00SRB               
 NPAZ 12110M001        001  2011 07 07 00 00 00  2017 09 18 10 00 00  LEICA GRX1200GGPRO                          999999  LEIAT504        LEIS                        999999    0.0000    0.0000    0.0000          NPAZ00SRB  NPAZ00SRB               
 NPAZ 12110M001        001  2017 09 18 10 00 00  2017 09 18 11 29 00  LEICA GRX1200GGPRO                          999999  TRM115000.00    TZGD                        999999    0.0000    0.0000    0.0000    90.0  NPAZ00SRB  NPAZ00SRB               
